@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShiraLink — Privacy Policy & Legal</title>
+  <style>
+    :root {
+      --primary: #115345;
+      --primary-dark: #0A382E;
+      --bg: #F3F8F6;
+      --card: #FFFFFF;
+      --text: #162320;
+      --muted: #526661;
+      --border: #DCE7E3;
+      --accent-soft: #E1F3EC;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Arabic", "Noto Nastaliq Urdu", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+    header {
+      background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+      color: #fff;
+      padding: 28px 20px;
+    }
+    .header-inner {
+      max-width: 860px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand h1 {
+      margin: 0;
+      font-size: 1.7rem;
+      letter-spacing: 0.3px;
+    }
+    .brand p {
+      margin: 4px 0 0;
+      opacity: 0.88;
+      font-size: 0.95rem;
+    }
+    .lang-box select {
+      appearance: none;
+      background: rgba(255,255,255,0.16);
+      color: #fff;
+      border: 1px solid rgba(255,255,255,0.35);
+      border-radius: 10px;
+      padding: 10px 14px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      outline: none;
+    }
+    .lang-box select option {
+      color: #162320;
+      background: #fff;
+    }
+    main {
+      max-width: 860px;
+      margin: 24px auto 48px;
+      padding: 0 16px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+      box-shadow: 0 4px 18px rgba(17, 83, 69, 0.06);
+    }
+    .meta {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--primary-dark);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+    h2 {
+      color: var(--primary);
+      font-size: 1.2rem;
+      margin: 24px 0 8px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    p { margin: 8px 0 12px; }
+    ul { margin: 8px 0 14px; padding-inline-start: 22px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--primary); font-weight: 600; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-top: 24px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="brand">
+        <h1>ShiraLink</h1>
+        <p id="subtitle">Privacy Policy & Legal Information</p>
+      </div>
+      <div class="lang-box">
+        <select id="langSelect" aria-label="Language">
+          <option value="ar">العربية</option>
+          <option value="no">Norsk</option>
+          <option value="en">English</option>
+          <option value="sv">Svenska</option>
+          <option value="de">Deutsch</option>
+          <option value="fr">Français</option>
+          <option value="tr">Türkçe</option>
+          <option value="pt">Português</option>
+          <option value="es">Español</option>
+          <option value="ur">اردو</option>
+          <option value="fa">فارسی</option>
+          <option value="ru">Русский</option>
+        </select>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="card">
+      <div class="meta" id="updated"></div>
+      <div id="content"></div>
+    </div>
+    <footer id="footer"></footer>
+  </main>
+
+  <script>
+    const EMAIL = "shiramark.studio@gmail.com";
+    const PKG = "com.shiramark.shiralink";
+
+    const T = {
+      en: {
+        dir: "ltr",
+        subtitle: "Privacy Policy & Legal Information",
+        updated: "Effective Date: December 27, 2026 • Package: " + PKG,
+        intro: "ShiraLink is developed by Shiramark Studio. This Privacy Policy explains what information is processed when you use ShiraLink for private chats, media sharing, voice/video calls, and offline peer-to-peer walkie-talkie communication.",
+        s1t: "1. Information We Collect",
+        s1: [
+          "Account Data: When you sign in with Google or email/password, we process your email address, unique user ID, and optional display name or profile photo. Your email address is never shown to other users.",
+          "Messages & Media: Messages, attachments, and call signaling data required to deliver real-time communication.",
+          "Offline Peer-to-Peer Data: Walkie-talkie audio and local transfers over Wi-Fi/LAN or Nearby Connections stay directly between connected devices and are protected with local encryption.",
+          "Technical Data: Basic device and error logs strictly needed to maintain security and fix crashes."
+        ],
+        s2t: "2. Permissions We Request",
+        s2: [
+          "Microphone & Camera: Only when you record voice notes or make voice/video calls and offline walkie-talkie transmissions.",
+          "Photos / Media / Files: Only when you choose to share media or save received files.",
+          "Nearby Devices / Wi-Fi / Bluetooth: Only to discover and connect to nearby peers for offline walkie-talkie and file transfer.",
+          "Notifications: To alert you of incoming messages and calls."
+        ],
+        s3t: "3. How We Use Information & Third-Party Services",
+        s3: "We use your data solely to authenticate your account, deliver messages and calls, and protect the service against abuse. We never sell your personal data or share it for third-party advertising. ShiraLink relies on Google Firebase (Authentication, Cloud Firestore, Cloud Messaging) and WebRTC STUN/TURN relay servers solely to establish secure connections.",
+        s4t: "4. Account & Data Deletion",
+        s4: "You may delete your account and associated personal data at any time directly from inside ShiraLink (Settings → Account), or by sending a deletion request to " + EMAIL + ". Verified requests are processed promptly.",
+        s5t: "5. Children's Privacy",
+        s5: "ShiraLink is not directed to children under 13 (or the minimum digital consent age in your country), and we do not knowingly collect data from children.",
+        s6t: "6. Contact Us",
+        s6: "For privacy questions, legal notices, or deletion requests, contact Shiramark Studio at: ",
+        footer: "© 2026 Shiramark Studio — ShiraLink (" + PKG + ")"
+      },
+      ar: {
+        dir: "rtl",
+        subtitle: "سياسة الخصوصية والمعلومات القانونية",
+        updated: "تاريخ السريان: 27 ديسمبر 2026 • المعرّف: " + PKG,
+        intro: "تطبيق ShiraLink مطوَّر من قِبل استوديو Shiramark. توضّح هذه السياسة البيانات التي تُعالَج عند استخدامك للتطبيق في المحادثات الخاصة، مشاركة الوسائط، المكالمات الصوتية والمرئية، والاتصال اللاسلكي المباشر دون إنترنت.",
+        s1t: "1. البيانات التي نجمعها",
+        s1: [
+          "بيانات الحساب: عند تسجيل الدخول عبر Google أو البريد الإلكتروني وكلمة المرور، نعالج بريدك الإلكتروني ومعرّف المستخدم والاسم الظاهر أو الصورة الاختيارية. لا يظهر بريدك الإلكتروني للمستخدمين الآخرين أبداً.",
+          "الرسائل والوسائط: الرسائل والمرفقات وبيانات إشارات المكالمات اللازمة لتشغيل التواصل الفوري.",
+          "الاتصال المباشر دون إنترنت (P2P): الصوت والملفات المرسلة عبر اللاسلكي أو الشبكة المحلية تنتقل مباشرة بين الأجهزة المتصلة بحماية وتشفير محلي دون رفعها للخوادم.",
+          "البيانات التقنية: سجلات الأعطال الأساسية اللازمة فقط للأمان وتحسين الاستقرار."
+        ],
+        s2t: "2. الأذونات التي يطلبها التطبيق",
+        s2: [
+          "الميكروفون والكاميرا: فقط عند إرسال رسائل صوتية أو إجراء مكالمات صوتية/مرئية أو استخدام اللاسلكي المباشر.",
+          "الصور والملفات: فقط عندما تختار إرسال وسائط أو حفظ ملفات مستلمة.",
+          "الأجهزة القريبة / Wi-Fi / البلوتوث: فقط للعثور على الأجهزة المجاورة والربط المباشر دون إنترنت.",
+          "الإشعارات: لتنبيهك بالرسائل والمكالمات الواردة."
+        ],
+        s3t: "3. استخدام البيانات والخدمات الخارجية",
+        s3: "نستخدم بياناتك فقط لتسجيل الدخول وتوصيل الرسائل والمكالمات وحماية الخدمة. لا نبيع بياناتك الشخصية ولا نشاركها لأغراض الإعلانات. يعتمد التطبيق على خدمات Google Firebase (للمصادقة وقاعدة البيانات والإشعارات) وخوادم WebRTC STUN/TURN فقط لتأسيس اتصال المكالمات.",
+        s4t: "4. حذف الحساب والبيانات",
+        s4: "يمكنك حذف حسابك وجميع بياناتك المرتبطة به في أي وقت مباشرة من داخل التطبيق (الإعدادات ← الحساب)، أو بإرسال طلب حذف إلى البريد " + EMAIL + " وسيتم تنفيذه فور التحقق.",
+        s5t: "5. خصوصية الأطفال",
+        s5: "تطبيق ShiraLink غير موجّه للأطفال دون سن 13 عاماً (أو السن القانونية المعمول بها في بلدك)، ولا نجمع بيانات الأطفال عن قصد.",
+        s6t: "6. تواصل معنا",
+        s6: "لأي استفسار حول الخصوصية أو المسائل القانونية أو حذف البيانات، تواصل مع Shiramark Studio عبر: ",
+        footer: "© 2026 Shiramark Studio — ShiraLink (" + PKG + ")"
+      },
+      no: {
+        dir: "ltr",
+        subtitle: "Personvernerklæring og juridisk informasjon",
+        updated: "Ikrafttredelsesdato: 27. desember 2026 • Pakke: " + PKG,
+        intro: "ShiraLink er utviklet av Shiramark Studio. Denne personvernerklæringen forklarer hvordan informasjon behandles når du bruker ShiraLink til private chatter, mediedeling, tale-/videosamtaler og frakoblet direktekommunikasjon (walkie-talkie).",
+        s1t: "1. Informasjon vi samler inn",
+        s1: [
+          "Kontodata: Når du logger inn med Google eller e-post/passord, behandler vi e-postadressen din, bruker-ID og valgfritt visningsnavn eller profilbilde. E-postadressen din vises aldri til andre brukere.",
+          "Meldinger og medier: Meldinger, vedlegg og anropssignalisering som kreves for sanntidskommunikasjon.",
+          "Frakoblet peer-to-peer: Lyd og lokale overføringer via Wi-Fi/LAN eller Nearby Connections går direkte mellom enhetene med lokal kryptering.",
+          "Tekniske data: Grunnleggende feillogger som kun brukes til sikkerhet og stabilitet."
+        ],
+        s2t: "2. Tillatelser vi ber om",
+        s2: [
+          "Mikrofon og kamera: Kun ved taleopptak, tale-/videosamtaler eller frakoblet walkie-talkie.",
+          "Bilder og filer: Kun når du velger å dele eller lagre filer.",
+          "Enheter i nærheten / Wi-Fi / Bluetooth: Kun for å finne og koble til enheter i nærheten uten internett.",
+          "Varsler: For å varsle deg om innkommende meldinger og samtaler."
+        ],
+        s3t: "3. Bruk av data og tredjepartstjenester",
+        s3: "Dataene brukes utelukkende til autentisering, levering av meldinger/samtaler og sikkerhet. Vi selger aldri personopplysninger og bruker dem ikke til tredjepartsannonsering. ShiraLink bruker Google Firebase og WebRTC STUN/TURN-servere utelukkende for å etablere sikre tilkoblinger.",
+        s4t: "4. Sletting av konto og data",
+        s4: "Du kan når som helst slette kontoen din og tilknyttede data direkte i ShiraLink (Innstillinger → Konto), eller ved å sende en forespørsel til " + EMAIL + ".",
+        s5t: "5. Barns personvern",
+        s5: "ShiraLink er ikke rettet mot barn under 13 år (eller gjeldende aldersgrense i ditt land), og vi samler ikke bevisst inn data fra barn.",
+        s6t: "6. Kontakt oss",
+        s6: "For spørsmål om personvern eller sletting av data, kontakt Shiramark Studio på: ",
+        footer: "© 2026 Shiramark Studio — ShiraLink (" + PKG + ")"
+      },
+      sv: {
+        dir: "ltr",
+        subtitle: "Integritetspolicy och juridisk information",
+        updated: "Gäller från: 27 december 2026 • Paket: " + PKG,
+        intro: "ShiraLink utvecklas av Shiramark Studio. Denna integritetspolicy förklarar hur data behandlas när du använder ShiraLink för privata chattar, mediedelning, röst-/videosamtal och offline-kommunikation direkt mellan enheter.",
+        s1t: "1. Information vi samlar in",
+        s1: [
+          "Kontouppgifter: Vid inloggning med Google eller e-post/lösenord behandlar vi din e-postadress, ditt användar-ID samt valfritt namn eller profilbild. Din e-postadress visas aldrig för andra användare.",
+          "Meddelanden och media: Meddelanden, bilagor och signaleringsdata som krävs för realtidskommunikation.",
+          "Offline peer-to-peer: Walkie-talkie-ljud och lokala filöverföringar via Wi-Fi/LAN eller Nearby sker direkt mellan anslutna enheter med lokal kryptering.",
+          "Tekniska data: Grundläggande krasch- och säkerhetsloggar för stabil drift."
+        ],
+        s2t: "2. Behörigheter vi begär",
+        s2: [
+          "Mikrofon och kamera: Endast vid röstmeddelanden, röst-/videosamtal eller offline walkie-talkie.",
+          "Foton och filer: Endast när du själv väljer att skicka eller spara filer.",
+          "Enheter i närheten / Wi-Fi / Bluetooth: Endast för att hitta och ansluta till närliggande enheter offline.",
+          "Aviseringar: För att meddela dig om inkommande meddelanden och samtal."
+        ],
+        s3t: "3. Användning av data och tredjepartstjänster",
+        s3: "Vi använder dina uppgifter enbart för inloggning, leverans av meddelanden/samtal och säkerhet. Vi säljer aldrig personuppgifter och visar ingen spårad tredjepartsreklam. ShiraLink använder Google Firebase och WebRTC STUN/TURN-servrar endast för att upprätta säkra anslutningar.",
+        s4t: "4. Radering av konto och data",
+        s4: "Du kan när som helst radera ditt konto och dina uppgifter direkt i ShiraLink (Inställningar → Konto) eller genom att mejla " + EMAIL + ".",
+        s5t: "5. Barns integritet",
+        s5: "ShiraLink riktar sig inte till barn under 13 år (eller gällande åldersgräns i ditt land) och vi samlar inte medvetet in data från barn.",
+        s6t: "6. Kontakta oss",
+        s6: "Vid frågor om integritet eller dataradering, kontakta Shiramark Studio på: ",
+        footer: "© 2026 Shiramark Studio — ShiraLink (" + PKG + ")"
+      },
+      de: {
+        dir: "ltr",
+        subtitle: "Datenschutzerklärung & Rechtliche Hinweise",
+        updated: "Gültig ab: 27. Dezember 2026 • Paket: " + PKG,
+        intro: "ShiraLink wird von Shiramark Studio entwickelt. Diese Datenschutzerklärung erläutert, welche Daten bei der Nutzung von ShiraLink für private Chats, Medienfreigabe, Sprach-/Videoanrufe und Offline-Peer-to-Peer-Walkie-Talkie verarbeitet werden.",
+        s1t: "1. Erhobene Daten",
+        s1: [
+          "Kontodaten: Bei der Anmeldung über Google oder E-Mail/Passwort verarbeiten wir Ihre E-Mail-Adresse, Benutzer-ID sowie optional Anzeigename oder Profilbild. Ihre E-Mail-Adresse wird anderen Nutzern niemals angezeigt.",
+          "Nachrichten & Medien: Inhalte und Signalisierungsdaten, die zur Zustellung von Chats und Anrufen erforderlich sind.",
+          "Offline-Peer-to-Peer: Walkie-Talkie-Audio und lokale Übertragungen über WLAN/LAN oder Nearby bleiben direkt zwischen verbundenen Geräten mit lokaler Verschlüsselung.",
+          "Technische Daten: Grundlegende Absturz- und Sicherheitsprotokolle zur Aufrechterhaltung der Stabilität."
+        ],
+        s2t: "2. Angeforderte Berechtigungen",
+        s2: [
+          "Mikrofon & Kamera: Nur für Sprachnachrichten, Sprach-/Videoanrufe oder Offline-Walkie-Talkie.",
+          "Fotos & Dateien: Nur, wenn Sie Medien senden oder empfangene Dateien speichern.",
+          "Geräte in der Nähe / WLAN / Bluetooth: Nur zur Offline-Verbindung mit Geräten in der Umgebung.",
+          "Benachrichtigungen: Für Hinweise zu eingehenden Nachrichten und Anrufen."
+        ],
+        s3t: "3. Datennutzung & Drittanbieterdienste",
+        s3: "Ihre Daten dienen ausschließlich der Authentifizierung, der Übermittlung von Nachrichten/Anrufen und dem Schutz vor Missbrauch. Wir verkaufen niemals personenbezogene Daten und nutzen sie nicht für Drittanbieter-Werbung. ShiraLink nutzt Google Firebase sowie WebRTC-STUN/TURN-Server ausschließlich zum Verbindungsaufbau.",
+        s4t: "4. Löschung von Konto & Daten",
+        s4: "Sie können Ihr Konto und zugehörige Daten jederzeit direkt in ShiraLink (Einstellungen → Konto) löschen oder eine Löschanfrage an " + EMAIL + " senden.",
+        s5t: "5. Datenschutz für Kinder",
+        s5: "ShiraLink richtet sich nicht an Kinder unter 13 Jahren (bzw. dem gesetzlichen Mindestalter Ihres Landes). Wir erheben wissentlich keine Daten von Kindern.",
+        s6t: "6. Kontakt",
+        s6: "Bei Fragen zum Datenschutz oder zur Datenlöschung erreichen Sie Shiramark Studio unter: ",
+        footer: "© 2026 Shiramark Studio — ShiraLink (" + PKG + ")"
+      },
+      fr: {
+        dir: "ltr",
+        subtitle: "Politique de confidentialité et mentions légales",
+        updated: "Date d'entrée en vigueur : 27 décembre 2026 • Package : " + PKG,
+        intro: "ShiraLink est développé par Shiramark Studio. Cette politique explique comment vos données sont traitées lors de l'utilisation de ShiraLink pour la messagerie privée, le partage de médias, les appels audio/vidéo et le talkie-walkie hors ligne pair-à-pair.",
+        s1t: "1. Données collectées",
+        s1: [
+          "Données de compte : lors de la connexion via Google ou e-mail/mot de passe, nous traitons votre adresse e-mail, identifiant utilisateur et nom ou photo facultatifs. Votre e-mail n'est jamais affiché aux autres utilisateurs.",
+          "Messages et médias : messages, pièces jointes et données de signalisation nécessaires aux échanges en temps réel.",
+          "Pair-à-pair hors ligne : l'audio du talkie-walkie et les transferts locaux via Wi-Fi/LAN ou Nearby restent directement entre appareils connectés avec chiffrement local.",
+          "Données techniques : journaux d'erreurs minimaux nécessaires à la sécurité et à la stabilité."
+        ],
+        s2t: "2. Autorisations demandées",
+        s2: [
+          "Microphone et caméra : uniquement pour les messages vocaux, appels audio/vidéo et talkie-walkie hors ligne.",
+          "Photos et fichiers : uniquement lorsque vous partagez ou enregistrez des fichiers.",
+          "Appareils à proximité / Wi-Fi / Bluetooth : uniquement pour détecter et connecter les appareils voisins hors ligne.",
+          "Notifications : pour vous avertir des nouveaux messages et appels."
+        ],
+        s3t: "3. Utilisation des données et services tiers",
+        s3: "Vos données servent uniquement à l'authentification, à la transmission des communications et à la sécurité. Nous ne vendons jamais vos données personnelles et ne les utilisons pas à des fins publicitaires. ShiraLink utilise Google Firebase et des serveurs WebRTC STUN/TURN uniquement pour établir les connexions.",
+        s4t: "4. Suppression du compte et des données",
+        s4: "Vous pouvez supprimer votre compte et vos données à tout moment directement dans ShiraLink (Paramètres → Compte) ou en écrivant à " + EMAIL + ".",
+        s5t: "5. Confidentialité des enfants",
+        s5: "ShiraLink ne s'adresse pas aux enfants de moins de 13 ans (ou l'âge légal applicable dans votre pays) et ne collecte pas sciemment de données d'enfants.",
+        s6t: "6. Contact",
+        s6: "Pour toute question relative à la confidentialité ou à la suppression des données, contactez Shiramark Studio : ",
+        footer: "© 2026 Shiramark Studio — ShiraLink (" + PKG + ")"
+      },
+      tr: {
+        dir: "ltr",
+        subtitle: "Gizlilik Politikası ve Yasal Bilgiler",
+        updated: "Yürürlük Tarihi: 27 Aralık 2026 • Paket: " + PKG,
+        intro: "ShiraLink, Shiramark Studio tarafından geliştirilmiştir. Bu politika; özel sohbetler, medya paylaşımı, sesli/görüntülü aramalar ve çevrimdışı telsiz (P2P) iletişimi sırasında verilerinizin nasıl işlendiğini açıklar.",
+        s1t: "1. Topladığımız Bilgiler",
+        s1: [
+          "Hesap Bilgileri: Google veya e-posta/şifre ile giriş yaptığınızda e-posta adresiniz, kullanıcı kimliğiniz ve isteğe bağlı ad/profil fotoğrafınız işlenir. E-posta adresiniz diğer kullanıcılara asla gösterilmez.",
+          "Mesajlar ve Medya: Gerçek zamanlı iletişimi sağlamak için gereken mesajlar, ekler ve arama sinyalleri.",
+          "Çevrimdışı Eşler Arası (P2P): Wi-Fi/LAN veya Yakındaki Bağlantılar üzerinden yapılan telsiz sesi ve dosya aktarımları yerel şifreleme ile doğrudan cihazlar arasında kalır.",
+          "Teknik Veriler: Yalnızca güvenlik ve hata giderme için gerekli temel tanılama kayıtları."
+        ],
+        s2t: "2. İstenen İzinler",
+        s2: [
+          "Mikrofon ve Kamera: Yalnızca sesli mesaj, sesli/görüntülü arama veya çevrimdışı telsiz kullandığınızda.",
+          "Fotoğraflar ve Dosyalar: Yalnızca medya paylaşmak veya alınan dosyaları kaydetmek istediğinizde.",
+          "Yakındaki Cihazlar / Wi-Fi / Bluetooth: Yalnızca çevrimdışı bağlantı için yakındaki cihazları bulmak amacıyla.",
+          "Bildirimler: Gelen mesaj ve aramalardan sizi haberdar etmek için."
+        ],
+        s3t: "3. Verilerin Kullanımı ve Üçüncü Taraf Hizmetler",
+        s3: "Verileriniz yalnızca kimlik doğrulama, iletişim iletimi ve güvenlik amacıyla kullanılır. Kişisel verilerinizi asla satmayız ve reklam takibi için paylaşmayız. ShiraLink, bağlantıları kurmak için yalnızca Google Firebase ve WebRTC STUN/TURN sunucularını kullanır.",
+        s4t: "4. Hesap ve Veri Silme",
+        s4: "Hesabınızı ve ilişkili verilerinizi istediğiniz zaman doğrudan ShiraLink içinden (Ayarlar → Hesap) silebilir veya " + EMAIL + " adresine silme talebi gönderebilirsiniz.",
+        s5t: "5. Çocukların Gizliliği",
+        s5: "ShiraLink 13 yaşından küçük çocuklara (veya ülkenizdeki yasal yaş sınırının altındakilere) yönelik değildir ve bilerek çocuk verisi toplamayız.",
+        s6t: "6. İletişim",
+        s6: "Gizlilik soruları veya veri silme talepleri için Shiramark Studio ile iletişime geçin: ",
+        footer: "© 2026 Shiramark Studio — ShiraLink (" + PKG + ")"
+      },
+      pt: {
+        dir: "ltr",
+        subtitle: "Política de Privacidade e Informações Legais",
+        updated: "Data de vigência: 27 de dezembro de 2026 • Pacote: " + PKG,
+        intro: "O ShiraLink é desenvolvido pela Shiramark Studio. Esta Política de Privacidade explica como os dados são tratados ao usar o ShiraLink para conversas privadas, envio de mídia, chamadas de voz/vídeo e walkie-talkie offline ponto a ponto.",
+        s1t: "1. Informações que Coletamos",
+        s1: [
+          "Dados da Conta: ao entrar com Google ou e-mail/senha, processamos seu e-mail, ID de usuário e nome ou foto opcionais. Seu e-mail nunca é exibido a outros usuários.",
+          "Mensagens e Mídia: mensagens, anexos e sinalização necessários para entregas em tempo real.",
+          "Ponto a Ponto Offline (P2P): áudio de walkie-talkie e transferências locais via Wi-Fi/LAN ou Nearby permanecem diretamente entre os dispositivos com criptografia local.",
+          "Dados Técnicos: registros básicos de falhas usados apenas para segurança e estabilidade."
+        ],
+        s2t: "2. Permissões Solicitadas",
+        s2: [
+          "Microfone e Câmera: somente para notas de voz, chamadas de áudio/vídeo ou walkie-talkie offline.",
+          "Fotos e Arquivos: somente quando você escolhe compartilhar ou salvar arquivos.",
+          "Dispositivos Próximos / Wi-Fi / Bluetooth: somente para localizar e conectar dispositivos próximos offline.",
+          "Notificações: para avisar sobre novas mensagens e chamadas."
+        ],
+        s3t: "3. Uso das Informações e Serviços de Terceiros",
+        s3: "Usamos seus dados apenas para autenticação, entrega de mensagens/chamadas e segurança. Nunca vendemos dados pessoais nem os usamos para publicidade de terceiros. O ShiraLink utiliza Google Firebase e servidores WebRTC STUN/TURN apenas para estabelecer conexões.",
+        s4t: "4. Exclusão de Conta e Dados",
+        s4: "Você pode excluir sua conta e seus dados a qualquer momento diretamente no ShiraLink (Configurações → Conta) ou enviando uma solicitação para " + EMAIL + ".",
+        s5t: "5. Privacidade de Crianças",
+        s5: "O ShiraLink não é direcionado a menores de 13 anos (ou idade mínima legal em seu país) e não coletamos dados de crianças intencionalmente.",
+        s6t: "6. Contato",
+        s6: "Para dúvidas sobre privacidade ou solicitações de exclusão, entre em contato com a Shiramark Studio: ",
+        footer: "© 2026 Shiramark Studio — ShiraLink (" + PKG + ")"
+      },
+      es: {
+        dir: "ltr",
+        subtitle: "Política de Privacidad e Información Legal",
+        updated: "Fecha de vigencia: 27 de diciembre de 2026 • Paquete: " + PKG,
+        intro: "ShiraLink es desarrollado por Shiramark Studio. Esta Política de Privacidad explica cómo se procesa la información cuando usas ShiraLink para chats privados, envío de archivos, llamadas de voz/video y walkie-talkie sin conexión entre dispositivos.",
+        s1t: "1. Información que Recopilamos",
+        s1: [
+          "Datos de cuenta: al iniciar sesión con Google o correo/contraseña, procesamos tu correo electrónico, ID de usuario y nombre o foto opcionales. Tu correo nunca se muestra a otros usuarios.",
+          "Mensajes y multimedia: mensajes, archivos adjuntos y señalización necesarios para la comunicación en tiempo real.",
+          "Conexión sin internet (P2P): el audio del walkie-talkie y las transferencias locales por Wi-Fi/LAN o Nearby permanecen directamente entre los dispositivos con cifrado local.",
+          "Datos técnicos: registros básicos de errores usados únicamente para seguridad y estabilidad."
+        ],
+        s2t: "2. Permisos Solicitados",
+        s2: [
+          "Micrófono y cámara: solo para notas de voz, llamadas de voz/video o walkie-talkie sin conexión.",
+          "Fotos y archivos: solo cuando decides compartir o guardar archivos.",
+          "Dispositivos cercanos / Wi-Fi / Bluetooth: solo para detectar y conectar dispositivos cercanos sin internet.",
+          "Notificaciones: para avisarte de mensajes y llamadas entrantes."
+        ],
+        s3t: "3. Uso de Datos y Servicios de Terceros",
+        s3: "Usamos tus datos únicamente para autenticarte, entregar mensajes y llamadas, y proteger el servicio. Nunca vendemos tus datos personales ni los compartimos para publicidad. ShiraLink usa Google Firebase y servidores WebRTC STUN/TURN solo para establecer conexiones seguras.",
+        s4t: "4. Eliminación de Cuenta y Datos",
+        s4: "Puedes eliminar tu cuenta y datos asociados en cualquier momento directamente dentro de ShiraLink (Ajustes → Cuenta) o enviando una solicitud a " + EMAIL + ".",
+        s5t: "5. Privacidad Infantil",
+        s5: "ShiraLink no está dirigido a menores de 13 años (o la edad mínima legal en tu país) y no recopilamos datos de menores de forma intencionada.",
+        s6t: "6. Contacto",
+        s6: "Para consultas de privacidad o solicitudes de eliminación, escribe a Shiramark Studio: ",
+        footer: "© 2026 Shiramark Studio — ShiraLink (" + PKG + ")"
+      },
+      ur: {
+        dir: "rtl",
+        subtitle: "رازداری کی پالیسی اور قانونی معلومات",
+        updated: "نفاذ کی تاریخ: 27 دسمبر 2026 • پیکج: " + PKG,
+        intro: "ShiraLink کو Shiramark Studio نے تیار کیا ہے۔ یہ پالیسی وضاحت کرتی ہے کہ نجی چیٹس، میڈیا شیئرنگ، آڈیو/ویڈیو کالز، اور آف لائن واکی ٹاکی (P2P) کے استعمال کے دوران آپ کی معلومات کو کس طرح استعمال کیا جاتا ہے۔",
+        s1t: "1. ہم کون سی معلومات جمع کرتے ہیں",
+        s1: [
+          "اکاؤنٹ ڈیٹا: Google یا ای میل/پاس ورڈ سے سائن ان کرنے پر آپ کا ای میل، یوزر آئی ڈی اور اختیاری نام/تصویر پروسیس کی جاتی ہے۔ آپ کا ای میل کبھی دوسرے صارفین کو نہیں دکھایا جاتا۔",
+          "پیغامات اور میڈیا: فوری پیغام رسانی اور کالز کی ترسیل کے لیے ضروری ڈیٹا۔",
+          "آف لائن P2P ڈیٹا: Wi-Fi/LAN یا Nearby کے ذریعے واکی ٹاکی آڈیو اور فائل ٹرانسفر مقامی انکرپشن کے ساتھ براہ راست آلات کے درمیان رہتا ہے۔",
+          "تکنیکی ڈیٹا: ایپ کی حفاظت اور خرابیوں کی اصلاح کے لیے بنیادی لاگز۔"
+        ],
+        s2t: "2. ایپ کی اجازتیں",
+        s2: [
+          "مائیکروفون اور کیمرہ: صرف وائس نوٹس، آڈیو/ویڈیو کالز یا آف لائن واکی ٹاکی کے وقت۔",
+          "تصاویر اور فائلیں: صرف تب جب آپ خود میڈیا بھیجیں یا موصولہ فائلیں محفوظ کریں۔",
+          "قریبی آلات / Wi-Fi / بلوٹوتھ: صرف انٹرنیٹ کے بغیر قریبی آلات سے جڑنے کے لیے۔",
+          "نوٹیفکیشنز: نئے پیغامات اور کالز کی اطلاع دینے کے لیے۔"
+        ],
+        s3t: "3. معلومات کا استعمال اور تھرڈ پارٹی سروسز",
+        s3: "آپ کا ڈیٹا صرف سائن ان، پیغامات/کالز کی ترسیل اور سیکیورٹی کے لیے استعمال ہوتا ہے۔ ہم آپ کا ذاتی ڈیٹا کبھی فروخت نہیں کرتے اور نہ اشتہارات کے لیے شیئر کرتے ہیں۔ ShiraLink صرف محفوظ کنکشن کے لیے Google Firebase اور WebRTC STUN/TURN سرورز استعمال کرتا ہے۔",
+        s4t: "4. اکاؤنٹ اور ڈیٹا حذف کرنا",
+        s4: "آپ کسی بھی وقت براہ راست ShiraLink کے اندر سے (Settings → Account) اپنا اکاؤنٹ اور ڈیٹا حذف کر سکتے ہیں، یا " + EMAIL + " پر درخواست بھیج سکتے ہیں۔",
+        s5t: "5. بچوں کی رازداری",
+        s5: "ShiraLink 13 سال سے کم عمر بچوں (یا آپ کے ملک کی قانونی عمر سے کم) کے لیے نہیں ہے اور ہم جان بوجھ کر بچوں کا ڈیٹا جمع نہیں کرتے۔",
+        s6t: "6. رابطہ کریں",
+        s6: "رازداری یا ڈیٹا حذف کرنے سے متعلق سوالات کے لیے Shiramark Studio سے رابطہ کریں: ",
+        footer: "© 2026 Shiramark Studio — ShiraLink (" + PKG + ")"
+      },
+      fa: {
+        dir: "rtl",
+        subtitle: "سیاست حفظ حریم خصوصی و اطلاعات حقوقی",
+        updated: "تاریخ اجرا: ۲۷ دسامبر ۲۰۲۶ • شناسه بسته: " + PKG,
+        intro: "برنامه ShiraLink توسط Shiramark Studio توسعه داده شده است. این سند توضیح می‌دهد هنگام استفاده از ShiraLink برای گفت‌وگوی خصوصی، ارسال رسانه، تماس صوتی/تصویری و بی‌سیم آفلاین (P2P) چه داده‌هایی پردازش می‌شود.",
+        s1t: "۱. اطلاعاتی که جمع‌آوری می‌کنیم",
+        s1: [
+          "اطلاعات حساب: هنگام ورود با Google یا ایمیل/رمز عبور، ایمیل، شناسه کاربری و نام یا تصویر اختیاری شما پردازش می‌شود. ایمیل شما هرگز به کاربران دیگر نمایش داده نمی‌شود.",
+          "پیام‌ها و رسانه‌ها: پیام‌ها، پیوست‌ها و داده‌های سیگنالینگ مورد نیاز برای ارتباط آنی.",
+          "ارتباط آفلاین همتا به همتا (P2P): صدا و انتقال فایل از طریق Wi-Fi/LAN یا Nearby با رمزنگاری محلی مستقیماً بین دستگاه‌ها انجام می‌شود.",
+          "اطلاعات فنی: گزارش‌های خطای پایه صرفاً برای امنیت و پایداری برنامه."
+        ],
+        s2t: "۲. مجوزهای درخواستی",
+        s2: [
+          "میکروفون و دوربین: فقط هنگام ارسال پیام صوتی، تماس صوتی/تصویری یا بی‌سیم آفلاین.",
+          "تصاویر و فایل‌ها: فقط زمانی که قصد ارسال یا ذخیره فایل دارید.",
+          "دستگاه‌های نزدیک / Wi-Fi / بلوتوث: فقط برای یافتن و اتصال به دستگاه‌های اطراف بدون اینترنت.",
+          "اعلان‌ها: برای اطلاع‌رسانی پیام‌ها و تماس‌های ورودی."
+        ],
+        s3t: "۳. نحوه استفاده و خدمات شخص ثالث",
+        s3: "داده‌های شما صرفاً برای احراز هویت، تحویل پیام‌ها/تماس‌ها و حفظ امنیت به کار می‌رود. ما هرگز اطلاعات شخصی شما را نمی‌فروشیم و برای تبلیغات استفاده نمی‌کنیم. ShiraLink تنها برای برقراری ارتباط امن از Google Firebase و سرورهای WebRTC STUN/TURN استفاده می‌کند.",
+        s4t: "۴. حذف حساب و داده‌ها",
+        s4: "شما می‌توانید در هر زمان حساب و داده‌های مرتبط خود را مستقیماً از داخل ShiraLink (تنظیمات ← حساب کاربری) حذف کنید یا درخواست خود را به " + EMAIL + " ارسال نمایید.",
+        s5t: "۵. حریم خصوصی کودکان",
+        s5: "ShiraLink برای کودکان زیر ۱۳ سال (یا حداقل سن قانونی کشور شما) طراحی نشده است و ما آگاهانه داده‌ای از کودکان جمع‌آوری نمی‌کنیم.",
+        s6t: "۶. تماس با ما",
+        s6: "برای پرسش‌های حریم خصوصی یا درخواست حذف داده با Shiramark Studio تماس بگیرید: ",
+        footer: "© 2026 Shiramark Studio — ShiraLink (" + PKG + ")"
+      },
+      ru: {
+        dir: "ltr",
+        subtitle: "Политика конфиденциальности и правовая информация",
+        updated: "Дата вступления в силу: 27 декабря 2026 г. • Пакет: " + PKG,
+        intro: "Приложение ShiraLink разработано Shiramark Studio. Настоящая политика объясняет, какие данные обрабатываются при использовании ShiraLink для приватных чатов, обмена медиа, аудио-/видеозвонков и офлайн-рации (P2P).",
+        s1t: "1. Какие данные мы собираем",
+        s1: [
+          "Данные аккаунта: при входе через Google или email/пароль обрабатываются ваш адрес электронной почты, идентификатор пользователя, а также имя и фото профиля (по желанию). Ваш email никогда не показывается другим пользователям.",
+          "Сообщения и медиа: сообщения, вложения и сигнальные данные, необходимые для связи в реальном времени.",
+          "Офлайн P2P-данные: аудио рации и локальные передачи через Wi-Fi/LAN или Nearby передаются напрямую между устройствами с локальным шифрованием.",
+          "Технические данные: минимальные журналы сбоев, необходимые для безопасности и стабильности."
+        ],
+        s2t: "2. Запрашиваемые разрешения",
+        s2: [
+          "Микрофон и камера: только для голосовых сообщений, аудио-/видеозвонков и офлайн-рации.",
+          "Фото и файлы: только когда вы отправляете медиа или сохраняете полученные файлы.",
+          "Устройства рядом / Wi-Fi / Bluetooth: только для поиска и подключения устройств поблизости без интернета.",
+          "Уведомления: для оповещения о входящих сообщениях и звонках."
+        ],
+        s3t: "3. Использование данных и сторонние сервисы",
+        s3: "Данные используются исключительно для входа, доставки сообщений/звонков и защиты сервиса. Мы никогда не продаем персональные данные и не используем их для сторонней рекламы. ShiraLink использует Google Firebase и серверы WebRTC STUN/TURN только для установления соединений.",
+        s4t: "4. Удаление аккаунта и данных",
+        s4: "Вы можете в любое время удалить аккаунт и связанные с ним данные прямо в ShiraLink (Настройки → Аккаунт) или направив запрос на " + EMAIL + ".",
+        s5t: "5. Конфиденциальность детей",
+        s5: "ShiraLink не предназначен для детей младше 13 лет (или минимального возраста согласия в вашей стране), и мы сознательно не собираем данные детей.",
+        s6t: "6. Контакты",
+        s6: "По вопросам конфиденциальности и удаления данных свяжитесь с Shiramark Studio: ",
+        footer: "© 2026 Shiramark Studio — ShiraLink (" + PKG + ")"
+      }
+    };
+
+    function render(lang) {
+      const d = T[lang] || T.en;
+      document.documentElement.lang = lang;
+      document.documentElement.dir = d.dir;
+      document.getElementById("subtitle").textContent = d.subtitle;
+      document.getElementById("updated").textContent = d.updated;
+      document.getElementById("footer").textContent = d.footer;
+      document.getElementById("langSelect").value = lang;
+
+      const listHtml = (items) => "<ul>" + items.map(i => `<li>${i}</li>`).join("") + "</ul>";
+      document.getElementById("content").innerHTML = `
+        <p>${d.intro}</p>
+        <h2>${d.s1t}</h2>
+        ${listHtml(d.s1)}
+        <h2>${d.s2t}</h2>
+        ${listHtml(d.s2)}
+        <h2>${d.s3t}</h2>
+        <p>${d.s3}</p>
+        <h2>${d.s4t}</h2>
+        <p>${d.s4}</p>
+        <h2>${d.s5t}</h2>
+        <p>${d.s5}</p>
+        <h2>${d.s6t}</h2>
+        <p>${d.s6}<a href="mailto:${EMAIL}">${EMAIL}</a></p>
+      `;
+    }
+
+    function detectLang() {
+      const param = new URLSearchParams(location.search).get("lang");
+      if (param && T[param]) return param;
+      const nav = (navigator.language || "en").toLowerCase().slice(0, 2);
+      if (nav === "nb" || nav === "nn") return "no";
+      return T[nav] ? nav : "en";
+    }
+
+    const select = document.getElementById("langSelect");
+    select.addEventListener("change", (e) => render(e.target.value));
+    render(detectLang());
+  </script>
+</body>
+</html>
